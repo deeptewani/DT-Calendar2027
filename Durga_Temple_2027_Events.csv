@@ -1,78 +1,77 @@
-﻿date,name,category,recurrence,weekday,week_of_month,notes
-"","Sunderkand Pooja","Monthly","monthly","6","1","11 AM–1 PM"
-"","Jagannath Pooja","Monthly","monthly","6","2","11 AM–1 PM. "
-"","Satyanarayan Katha","Monthly","monthly","0","2","11 AM–1 PM"
-"","Bhajan Sandhya","Monthly","monthly","0","2","4:30–5:30 PM"
-"","Monthly Kirtan","Monthly","monthly","0","3","11 AM–1 PM. Langar after Kirtan."
-"","Gayatri Pooja","Monthly","monthly","0","1","11 AM–1 PM"
-"","Durga & Lakshmi Pooja","Monthly","monthly","5","1","6–7 PM"
-"","Saraswati Pooja","Monthly","monthly","5","2","6–7 PM"
-"","Umya & Parvati Pooja","Monthly","monthly","5","3","6–7 PM"
-"","Mata ke Bhajan","Monthly","monthly","5","4","6–7 PM"
-"","Jalaram Bapa Bhajans","Monthly","monthly","4","2","Second Thursday of every month. Evening;"
-"","Shiv Pooja","Weekly","weekly","1","","Weekly program. Program time to be confirmed."
-"","Hanuman Chaalisa","Weekly","weekly","2","","Weekly program. Program time to be confirmed."
-"","Ganesha Pooja","Weekly","weekly","3","","Weekly program. Program time to be confirmed."
-"","Sai Baba Bhajans","Weekly","weekly","4","","Weekly program. Program time to be confirmed."
-"","Mata Pooja","Weekly","weekly","5","","Weekly program. Program time to be confirmed."
-"2027-01-13","Lohri","Festival","once","","","Evening outdoor celebration."
-"2027-01-14","Makar Sankranti / Pongal","Festival","once","","","Pooja and khichri prasad."
-"2027-02-11","Saraswati Puja / Vasant Panchami","Festival","once","","","Annual Saraswati celebration."
-"2027-03-06","Maha Shivaratri","Festival","once","","","Evening celebrations."
-"2027-03-21","Holika Dahan","Festival","once","","","Evening outdoor program."
-"2027-03-22","Holi / Dhulandi","Festival","once","","","Festival date. Temple color-play celebration date to be confirmed."
-"2027-04-07","Ugadi / Chaitra Navratri opens","Festival","once","","","Opening pooja and New Year celebrations."
-"2027-04-14","Ram Navami","Festival","once","","","Lord Rama birthday celebration."
-"2027-04-14","Baisakhi","Festival","once","","","Confirm combined Baisakhi / Vishu temple celebration date."
-"2027-04-15","Vishu","Festival","once","","","Confirm local observance and combined temple program date."
-"2027-04-20","Hanuman Jayanti","Festival","once","","","Evening celebration."
-"2027-07-05","Jagannath Rath Yatra","Festival","once","","","Festival date. Temple procession date to be confirmed."
-"2027-07-18","Guru Purnima","Festival","once","","","Coincides with Monthly Kirtan."
-"2027-08-16","Raksha Bandhan","Festival","once","","","Local observance."
-"2027-09-02","Hartalika Teej","Festival","once","","","Pooja time to be confirmed."
-"2027-09-03","Ganesh Chaturthi","Festival","once","","","Festival observance. The proposed temple program opens today."
-"2027-10-09","Dussehra / Ravan Dahan","Festival","once","","","Evening celebration."
-"2027-10-18","Karwa Chauth","Festival","once","","","Afternoon pooja. Confirm local moonrise."
-"2027-10-26","Dhanteras","Festival","once","","","Evening program."
-"2027-10-28","Diwali / Lakshmi Puja","Festival","once","","","Lakshmi Puja. Program time to be confirmed."
-"2027-11-05","Jalaram Bapa Jayanti","Festival","once","","","Confirm temple celebration time."
-"2027-04-07","Chaitra Navratri prayers","Proposed","once","","","Proposed nine-day prayer program following the 2026 format. Morning and evening times to be confirmed."
-"2027-04-08","Chaitra Navratri prayers","Proposed","once","","","Proposed nine-day prayer program following the 2026 format. Morning and evening times to be confirmed."
-"2027-04-09","Chaitra Navratri prayers","Proposed","once","","","Proposed nine-day prayer program following the 2026 format. Morning and evening times to be confirmed."
-"2027-04-10","Chaitra Navratri prayers","Proposed","once","","","Proposed nine-day prayer program following the 2026 format. Morning and evening times to be confirmed."
-"2027-04-11","Chaitra Navratri prayers","Proposed","once","","","Proposed nine-day prayer program following the 2026 format. Morning and evening times to be confirmed."
-"2027-04-12","Chaitra Navratri prayers","Proposed","once","","","Proposed nine-day prayer program following the 2026 format. Morning and evening times to be confirmed."
-"2027-04-13","Chaitra Navratri prayers","Proposed","once","","","Proposed nine-day prayer program following the 2026 format. Morning and evening times to be confirmed."
-"2027-04-14","Chaitra Navratri prayers","Proposed","once","","","Proposed nine-day prayer program following the 2026 format. Morning and evening times to be confirmed."
-"2027-04-15","Chaitra Navratri prayers","Proposed","once","","","Proposed nine-day prayer program following the 2026 format. Morning and evening times to be confirmed."
-"2027-06-13","Shrimad Bhagwat Katha","Proposed","once","","","Proposed seven-day program, Sunday through Saturday, following the 2026 format."
-"2027-06-14","Shrimad Bhagwat Katha","Proposed","once","","","Proposed seven-day program, Sunday through Saturday, following the 2026 format."
-"2027-06-15","Shrimad Bhagwat Katha","Proposed","once","","","Proposed seven-day program, Sunday through Saturday, following the 2026 format."
-"2027-06-16","Shrimad Bhagwat Katha","Proposed","once","","","Proposed seven-day program, Sunday through Saturday, following the 2026 format."
-"2027-06-17","Shrimad Bhagwat Katha","Proposed","once","","","Proposed seven-day program, Sunday through Saturday, following the 2026 format."
-"2027-06-18","Shrimad Bhagwat Katha","Proposed","once","","","Proposed seven-day program, Sunday through Saturday, following the 2026 format."
-"2027-06-19","Shrimad Bhagwat Katha","Proposed","once","","","Proposed seven-day program, Sunday through Saturday, following the 2026 format."
-"2027-07-19","Shravan Shiv Abhishekam","Proposed","once","","","North Indian Shravan Monday. Confirm program time with priest. Replaces regular Shiv Pooja if approved."
-"2027-07-26","Shravan Shiv Abhishekam","Proposed","once","","","North Indian Shravan Monday. Confirm program time with priest. Replaces regular Shiv Pooja if approved."
-"2027-08-02","Shravan Shiv Abhishekam","Proposed","once","","","North Indian Shravan Monday. Confirm program time with priest. Replaces regular Shiv Pooja if approved."
-"2027-08-09","Shravan Shiv Abhishekam","Proposed","once","","","North Indian Shravan Monday. Confirm program time with priest. Replaces regular Shiv Pooja if approved."
-"2027-08-16","Shravan Shiv Abhishekam","Proposed","once","","","North Indian Shravan Monday. Confirm program time with priest. Replaces regular Shiv Pooja if approved."
-"2027-08-16","Kanwar Yatra","Proposed","once","","","Suggested final Shravan Monday. Confirm date with priest and committee."
-"2027-08-24","Janmashtami — date to confirm","Confirm","once","","","August 24 and 25 are alternative dates, not a two-day program. Sources differ. Priest to determine the temple observance."
-"2027-08-25","Janmashtami — date to confirm","Confirm","once","","","August 24 and 25 are alternative dates, not a two-day program. Sources differ. Priest to determine the temple observance."
-"2027-09-03","Ganesha Festival · Prana Pratishtha","Proposed","once","","","Proposed five-day program following the 2026 format. Pooja and Aarti times to be confirmed."
-"2027-09-04","Ganesha Festival · Day 2","Proposed","once","","","Proposed five-day program following the 2026 format. Pooja and Aarti times to be confirmed."
-"2027-09-05","Ganesha Festival · Day 3","Proposed","once","","","Proposed five-day program following the 2026 format. Pooja and Aarti times to be confirmed."
-"2027-09-06","Ganesha Festival · Day 4","Proposed","once","","","Proposed five-day program following the 2026 format. Pooja and Aarti times to be confirmed."
-"2027-09-07","Ganesha Festival · Visarjan","Proposed","once","","","Proposed five-day program following the 2026 format. Pooja and Aarti times to be confirmed."
-"2027-09-30","Sharad Navratri","Festival","once","","","Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
-"2027-10-01","Sharad Navratri","Festival","once","","","Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
-"2027-10-02","Sharad Navratri","Festival","once","","","Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
-"2027-10-03","Sharad Navratri","Festival","once","","","Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
-"2027-10-04","Sharad Navratri","Festival","once","","","Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
-"2027-10-05","Sharad Navratri","Festival","once","","","Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
-"2027-10-06","Sharad Navratri","Festival","once","","","Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
-"2027-10-07","Sharad Navratri","Festival","once","","","Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
-"2027-10-08","Sharad Navratri","Festival","once","","","Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
-"2027-10-02","Mata Ki Chowki","Proposed","once","","","Suggested Saturday during Navratri. Artist, time and langar arrangements to be confirmed."
-"2027-11-14","Jagannath Pran Pratishtha anniversary","Proposed","once","","","Preserves the November 14 anniversary date. Confirm whether scheduled by tithi."
+date,name,category,recurrence,weekday,week_of_month,notes
+"Wednesday, January 13, 2027",Lohri and Makar Sakranti Celebration,Festival,once,,,6.00 PM - 7.30 PM. Outdoor celebration. 
+"Saturday, February 13, 2027",Saraswati Puja / Vasant Panchami,Festival,once,,,11.30AM - 1.00PM Annual Saraswati celebration.
+"Saturday, March 6, 2027",Maha Shivaratri,Festival,once,,,6.00 PM - 7.30 PM. Evening celebrations.
+"Sunday, March 21, 2027",Holika Dahan,Festival,once,,,Evening outdoor program.
+"Monday, March 22, 2027",Holi / Dhulandi,Proposed,once,,,Festival date. Temple color-play celebration date to be confirmed.
+"Wednesday, April 7, 2027",Chaitra Navratri opens,Festival,once,,,Opening pooja 
+"Wednesday, April 7, 2027",Chaitra Navratri prayers,Festival,once,,,Nine-day prayer program. Morning and evening times to be confirmed.
+"Thursday, April 8, 2027",Chaitra Navratri prayers,Festival,once,,,Nine-day prayer program. Morning and evening times to be confirmed.
+"Friday, April 9, 2027",Chaitra Navratri prayers,Festival,once,,,Nine-day prayer program. Morning and evening times to be confirmed.
+"Saturday, April 10, 2027",Chaitra Navratri prayers,Festival,once,,,Nine-day prayer program. Morning and evening times to be confirmed.
+"Sunday, April 11, 2027",Chaitra Navratri prayers,Festival,once,,,Nine-day prayer program. Morning and evening times to be confirmed.
+"Monday, April 12, 2027",Chaitra Navratri prayers,Festival,once,,,Nine-day prayer program. Morning and evening times to be confirmed.
+"Tuesday, April 13, 2027",Chaitra Navratri prayers,Festival,once,,,Nine-day prayer program. Morning and evening times to be confirmed.
+"Wednesday, April 14, 2027",Ram Navami,Festival,once,,,Lord Rama birthday celebration.
+"Wednesday, April 14, 2027",Baisakhi,Festival,once,,,Confirm combined Baisakhi / Vishu temple celebration date.
+"Wednesday, April 14, 2027",Chaitra Navratri prayers,Proposed,once,,,Nine-day prayer program. Morning and evening times to be confirmed.
+"Thursday, April 15, 2027",Chaitra Navratri prayers,Proposed,once,,,Nine-day prayer program. Morning and evening times to be confirmed.
+"Tuesday, April 20, 2027",Hanuman Jayanti,Festival,once,,,6.00 PM - 7.30 PM. Evening celebrations.
+"Saturday, May 1, 2027",Pran Pratishtha,Proposed,,,,
+"Sunday, May 2, 2027",Pran Pratishtha,Proposed,,,,
+"Sunday, June 13, 2027",Shrimad Bhagwat Katha,Proposed,once,,,"Proposed seven-day program, Sunday through Saturday, following the 2026 format."
+"Monday, June 14, 2027",Shrimad Bhagwat Katha,Proposed,once,,,"Proposed seven-day program, Sunday through Saturday, following the 2026 format."
+"Tuesday, June 15, 2027",Shrimad Bhagwat Katha,Proposed,once,,,"Proposed seven-day program, Sunday through Saturday, following the 2026 format."
+"Wednesday, June 16, 2027",Shrimad Bhagwat Katha,Proposed,once,,,"Proposed seven-day program, Sunday through Saturday, following the 2026 format."
+"Thursday, June 17, 2027",Shrimad Bhagwat Katha,Proposed,once,,,"Proposed seven-day program, Sunday through Saturday, following the 2026 format."
+"Friday, June 18, 2027",Shrimad Bhagwat Katha,Proposed,once,,,"Proposed seven-day program, Sunday through Saturday, following the 2026 format."
+"Saturday, June 19, 2027",Shrimad Bhagwat Katha,Proposed,once,,,"Proposed seven-day program, Sunday through Saturday, following the 2026 format."
+"Monday, July 5, 2027",Jagannath Rath Yatra,Proposed,once,,,Festival date. Temple procession date to be confirmed.
+"Sunday, July 18, 2027",Guru Purnima,Festival,once,,,Coincides with Monthly Kirtan.
+"Monday, July 19, 2027",Shravan Shiv Abhishekam,Proposed,once,,,North Indian Shravan Monday. Confirm program time with priest. Replaces regular Shiv Pooja if approved.
+"Monday, July 26, 2027",Shravan Shiv Abhishekam,Proposed,once,,,North Indian Shravan Monday. Confirm program time with priest. Replaces regular Shiv Pooja if approved.
+"Monday, August 2, 2027",Shravan Shiv Abhishekam,Proposed,once,,,North Indian Shravan Monday. Confirm program time with priest. Replaces regular Shiv Pooja if approved.
+"Monday, August 9, 2027",Shravan Shiv Abhishekam,Proposed,once,,,North Indian Shravan Monday. Confirm program time with priest. Replaces regular Shiv Pooja if approved.
+"Monday, August 16, 2027",Shravan Shiv Abhishekam,Proposed,once,,,North Indian Shravan Monday. Confirm program time with priest. Replaces regular Shiv Pooja if approved.
+"Monday, August 16, 2027",Kanwar Yatra,Proposed,once,,,Suggested final Shravan Monday. Confirm date with priest and committee.
+"Tuesday, August 24, 2027",Janmashtami — date to confirm,Confirm,once,,,"August 24 and 25 are alternative dates, not a two-day program. Sources differ. Priest to determine the temple observance."
+"Wednesday, August 25, 2027",Janmashtami — date to confirm,Confirm,once,,,"August 24 and 25 are alternative dates, not a two-day program. Sources differ. Priest to determine the temple observance."
+"Thursday, September 2, 2027",Hartalika Teej,Festival,once,,,Pooja time to be confirmed.
+"Friday, September 3, 2027",Ganesh Chaturthi,Festival,once,,,Festival observance. The proposed temple program opens today.
+"Friday, September 3, 2027",Ganesha Festival · Prana Pratishtha,Proposed,once,,,Proposed five-day program following the 2026 format. Pooja and Aarti times to be confirmed.
+"Saturday, September 4, 2027",Ganesha Festival · Day 2,Proposed,once,,,Proposed five-day program following the 2026 format. Pooja and Aarti times to be confirmed.
+"Sunday, September 5, 2027",Ganesha Festival · Day 3,Proposed,once,,,Proposed five-day program following the 2026 format. Pooja and Aarti times to be confirmed.
+"Monday, September 6, 2027",Ganesha Festival · Day 4,Proposed,once,,,Proposed five-day program following the 2026 format. Pooja and Aarti times to be confirmed.
+"Tuesday, September 7, 2027",Ganesha Festival · Visarjan,Proposed,once,,,Proposed five-day program following the 2026 format. Pooja and Aarti times to be confirmed.
+"Thursday, September 30, 2027",Sharad Navratri,Festival,once,,,"Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
+"Friday, October 1, 2027",Sharad Navratri,Festival,once,,,"Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
+"Saturday, October 2, 2027",Sharad Navratri,Festival,once,,,"Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
+"Saturday, October 2, 2027",Mata Ki Chowki,Proposed,once,,,"Suggested Saturday during Navratri. Artist, time and langar arrangements to be confirmed."
+"Sunday, October 3, 2027",Sharad Navratri,Festival,once,,,"Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
+"Monday, October 4, 2027",Sharad Navratri,Festival,once,,,"Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
+"Tuesday, October 5, 2027",Sharad Navratri,Festival,once,,,"Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
+"Wednesday, October 6, 2027",Sharad Navratri,Festival,once,,,"Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
+"Thursday, October 7, 2027",Sharad Navratri,Festival,once,,,"Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
+"Friday, October 8, 2027",Sharad Navratri,Festival,once,,,"Mata Pooja, Aarti and Garba. Daily program times to be confirmed."
+"Saturday, October 9, 2027",Dussehra / Ravan Dahan,Festival,once,,,Evening celebration.
+"Monday, October 18, 2027",Karwa Chauth,Festival,once,,,Afternoon pooja. Confirm local moonrise.
+"Tuesday, October 26, 2027",Dhanteras,Festival,once,,,Evening program.
+"Thursday, October 28, 2027",Diwali / Lakshmi Puja,Festival,once,,,Lakshmi Puja. Program time to be confirmed.
+"Friday, November 5, 2027",Jalaram Bapa Jayanti,Festival,once,,,Confirm temple celebration time.
+"Sunday, November 14, 2027",Jagannath Pran Pratishtha anniversary,Proposed,once,,,Preserves the November 14 anniversary date. Confirm whether scheduled by tithi.
+,Sunderkand Pooja,Monthly,monthly,6,1,11 AM–1 PM
+,Jagannath Pooja,Monthly,monthly,6,2,11 AM–1 PM. 
+,Satyanarayan Katha,Monthly,monthly,0,2,11 AM–1 PM
+,Bhajan Sandhya,Monthly,monthly,0,2,4:30–5:30 PM
+,Monthly Kirtan,Monthly,monthly,0,3,11 AM–1 PM. Langar after Kirtan.
+,Gayatri Pooja,Monthly,monthly,0,1,11 AM–1 PM
+,Durga & Lakshmi Pooja,Monthly,monthly,5,1,6–7 PM
+,Saraswati Pooja,Monthly,monthly,5,2,6–7 PM
+,Umya & Parvati Pooja,Monthly,monthly,5,3,6–7 PM
+,Mata ke Bhajan,Monthly,monthly,5,4,6–7 PM
+,Jalaram Bapa Bhajans,Monthly,monthly,4,2,Second Thursday of every month. Evening;
+,Shiv Pooja,Weekly,weekly,1,,Weekly program. Program time to be confirmed.
+,Hanuman Chaalisa,Weekly,weekly,2,,Weekly program. Program time to be confirmed.
+,Ganesha Pooja,Weekly,weekly,3,,Weekly program. Program time to be confirmed.
+,Sai Baba Bhajans,Weekly,weekly,4,,Weekly program. Program time to be confirmed.
+,Mata Pooja,Weekly,weekly,5,,Weekly program. Program time to be confirmed.
