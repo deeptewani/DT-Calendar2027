@@ -160,7 +160,7 @@ async function loadDefaultCSV(){
  applyCSV(offlineCSV,'Saved offline copy');
  if(location.protocol==='file:'){get('csv-status').textContent='Offline calendar copy. Hosted calendar updates automatically from the CSV.';return}
  try{
-  const response=await fetch('./Durga_Temple_2027_Events.csv',{cache:'no-store'});
+  const response=await fetch('Durga_Temple_2027_Events.csv',{cache:'no-store'});
   if(!response.ok)throw Error('HTTP '+response.status);
   applyCSV(await response.text(),'Durga_Temple_2027_Events.csv');
   get('csv-status').textContent='';
